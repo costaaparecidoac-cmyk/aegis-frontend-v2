@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aegis - Gestão de Ativos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Aegis Mission Critical Infrastructure</h1>
+    <p>Gestão de Ativos - High Resilience Dashboard</p>
+</header>
+
+<div class="container">
+    <div class="input-area">
+        <input type="text" id="newInput" placeholder="Nome do Ativo (ex: Gerador)">
+        <input type="number" id="newQuantity" placeholder="Qtd">
+        <input type="number" id="newPrice" placeholder="Valor (R$)">
+        <button onclick="newItem()">Adicionar Ativo</button>
+    </div>
+
+    <table id="myTable">
+        <thead>
+            <tr>
+                <th>Ativo</th>
+                <th>Quantidade</th>
+                <th>Valor Unitário</th>
+                <th style="text-align: center;">Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            </tbody>
+    </table>
+</div>
+
+<script src="scripts.js"></script>
+
+</body>
+</html>
